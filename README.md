@@ -4,6 +4,8 @@
 
 [Portfolio, gameplay videos & CV](https://nika-cherkezishvili-portfolio.cuteaphid128.chatgpt.site) | [LinkedIn](https://www.linkedin.com/in/nika-cherkezishvili-b75922405/)
 
+**[Watch my 72-second game development showreel](https://nika-cherkezishvili-portfolio.cuteaphid128.chatgpt.site/showreel.html)** — five playable games, original mechanics and AI-assisted production.
+
 I am a fourth-year Information Technology student at BTU in Tbilisi, Georgia. I independently built five playable Roblox experiences during seven months of learning and development in 2026. Four of the projects were built during December 17–31, 2026. My contribution is concept creation, requirements, design decisions, AI-directed implementation, asset integration, playtesting and iteration; code and many assets are generated with AI rather than authored manually.
 
 ## Playable projects
